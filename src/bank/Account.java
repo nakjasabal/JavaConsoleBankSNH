@@ -1,7 +1,7 @@
 package bank;
 
 public class Account {
-	//멤버변수
+	//멤버변수sdsds
 	String accNumber; //계좌번호(String형), 
 	String name; //이름(String형), 
 	int balance; //잔액(int형)
